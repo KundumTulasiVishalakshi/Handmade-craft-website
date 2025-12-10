@@ -1,0 +1,83 @@
+body {
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+.registration-box {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 15px;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+.registration-box h2 {
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+.form-control {
+  border: none;
+  border-bottom: 2px solid #00d1b2;
+  border-radius: 0;
+  margin-bottom: 20px;
+  box-shadow: none;
+}
+.form-control:focus {
+  border-color: #0072ff;
+  outline: none;
+  box-shadow: none;
+}
+.btn-primary {
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  border: none;
+  padding: 10px;
+  width: 100%;
+  color: white;
+  font-weight: bold;
+  border-radius: 30px;
+  text-transform: uppercase;
+}
+.btn-primary:hover {
+  opacity: 0.95;
+}
+.signin-link {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+.signin-link a {
+  color: #0072ff;
+  text-decoration: none;
+  font-weight: 500;
+}
+.form-check-label {
+  font-size: 12px;
+}
+.form-check-input {
+  border-color: #00c6ff;
+}
+/* Make input text clearly visible */
+.form-control {
+  color: #000; /* dark input text */
+}
+
+/* Improve placeholder visibility */
+.form-control::placeholder {
+  color: #555; /* medium gray */
+  opacity: 1;
+}
+
+/* Add a soft focus glow for better UX */
+.form-control:focus {
+  background-color: #fff;
+  box-shadow: 0 0 5px rgba(0, 114, 255, 0.3);
+}

@@ -1,0 +1,109 @@
+/* -------- PAGE HEADER -------- */
+.page-header {
+    background: linear-gradient(90deg, #8e24aa, #6a1b9a);
+    color: white;
+    padding: 35px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* -------- MAIN SECTION -------- */
+.contact-section {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+/* Cards */
+.contact-card {
+    background: #fff;
+    width: 40%;
+    min-width: 300px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+    animation: fadeIn 1s;
+}
+
+/* Headings */
+.contact-card h2 {
+    margin-bottom: 18px;
+    color: #6a1b9a;
+    text-align: center;
+}
+
+/* Paragraphs */
+.contact-card p {
+    font-size: 16px;
+    margin: 10px 0;
+    line-height: 1.5;
+}
+
+.contact-card i {
+    color: #6a1b9a;
+    margin-right: 8px;
+}
+
+/* Social Buttons */
+.social-box {
+    margin-top: 20px;
+}
+
+.social {
+    display: block;
+    margin: 6px 0;
+    padding: 10px 15px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.whatsapp { background: #25D366; }
+.instagram { background: #E1306C; }
+.facebook { background: #1877F2; }
+
+/* -------- FORM -------- */
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.send-btn {
+    background: #8e24aa;
+    color: white;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.send-btn:hover {
+    background: #6a1b9a;
+}
+
+/* -------- MAP -------- */
+.map-box {
+    margin: 30px;
+    padding: 20px;
+    text-align: center;
+}
+
+.map-box h2 {
+    color: #6a1b9a;
+    margin-bottom: 15px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px);}
+    to { opacity: 1; transform: translateY(0);}
+}

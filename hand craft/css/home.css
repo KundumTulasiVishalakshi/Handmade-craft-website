@@ -1,0 +1,28 @@
+.hero {
+  background: url("images/craft-banner.jpg") no-repeat center center;
+  background-size: cover;
+  height: 120vh;           /* Increase height */
+  color: white;
+  display: flex;
+  align-items: flex-start; /* Allow content to move down */
+  justify-content: center;
+  padding-top: 200px;      /* Move content down */
+  text-shadow: 2px 2px 5px #000;
+}
+
+body{  
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+
+h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+footer {
+  margin-top: auto;
+  font-size: 14px;
+}

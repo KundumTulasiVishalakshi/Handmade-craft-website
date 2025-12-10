@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Products - Craftsy</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .card-img-top {
+      height: 250px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container my-5">
+    <h2 class="text-center mb-4 text-primary">Our Products</h2>
+    <div class="row">
+
+        <!-- Product 1 -->
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="C:\Users\VISHALAKSHI\OneDrive\Desktop\hand craft\images\handmade-vase.jpg" alt="Handmade Vase" class="card-img-top"
+                     onerror="this.onerror=null;this.src='https://via.placeholder.com/300x250?text=No+Image';">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Handmade Vase</h5>
+                    <p class="text-success fw-bold">$200</p>
+                    <button class="btn btn-primary" onclick="showPayment('Handmade Vase', 200)">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="C:\Users\VISHALAKSHI\OneDrive\Desktop\hand craft\images\decor baskets.jpg" alt="Decor Basket" class="card-img-top"
+                     onerror="this.onerror=null;this.src='https://via.placeholder.com/300x250?text=No+Image';">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Decor Basket</h5>
+                    <p class="text-success fw-bold">$250</p>
+                    <button class="btn btn-primary" onclick="showPayment('Decor Basket', 250)">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="C:\Users\VISHALAKSHI\OneDrive\Desktop\hand craft\images\painting mug.jpeg" alt="Painted Mug" class="card-img-top"
+                     onerror="this.onerror=null;this.src='https://via.placeholder.com/300x250?text=No+Image';">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Painted Mug</h5>
+                    <p class="text-success fw-bold">$150</p>
+                    <button class="btn btn-primary" onclick="showPayment('Painted Mug', 150)">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="C:\Users\VISHALAKSHI\OneDrive\Desktop\hand craft\images\wool scraf.jpg" alt="Wool Scarf" class="card-img-top"
+                     onerror="this.onerror=null;this.src='https://via.placeholder.com/300x250?text=No+Image';">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Wool Scarf</h5>
+                    <p class="text-success fw-bold">$1800</p>
+                    <button class="btn btn-primary" onclick="showPayment('Wool Scarf', 1800)">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="C:\Users\VISHALAKSHI\OneDrive\Desktop\hand craft\images\clay-pot.jpg" alt="Clay Pot" class="card-img-top"
+                     onerror="this.onerror=null;this.src='https://via.placeholder.com/300x250?text=No+Image';">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Clay Pot</h5>
+                    <p class="text-success fw-bold">$500</p>
+                    <button class="btn btn-primary" onclick="showPayment('Clay Pot', 500)">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="C:\Users\VISHALAKSHI\OneDrive\Desktop\hand craft\images\wooden-frame.jpg" alt="Wooden Frame" class="card-img-top"
+                     onerror="this.onerror=null;this.src='https://via.placeholder.com/300x250?text=No+Image';">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Wooden Frame</h5>
+                    <p class="text-success fw-bold">$300</p>
+                    <button class="btn btn-primary" onclick="showPayment('Wooden Frame', 300)">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="C:\Users\VISHALAKSHI\OneDrive\Desktop\hand craft\images\Embroidery-Wall-Art.jpg" alt="Embroidery Wall Art" class="card-img-top"
+                     onerror="this.onerror=null;this.src='https://via.placeholder.com/300x250?text=No+Image';">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Embroidery Wall Art</h5>
+                    <p class="text-success fw-bold">$350</p>
+                    <button class="btn btn-primary" onclick="showPayment('Embroidery Wall Art', 350)">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer class="bg-dark text-white text-center py-3">
+    &copy; 2025 Craftsy. All Rights Reserved.
+</footer>
+
+<!-- Payment Modal -->
+<div class="modal fade" id="paymentModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header bg-primary text-white">
+                <h5 class="modal-title">Complete Your Purchase</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <h5 id="productName" class="text-center fw-bold"></h5>
+                <p id="productPrice" class="text-center text-success fs-5"></p>
+
+                <hr>
+
+                <h6>Enter UPI Transaction ID (If Paid):</h6>
+                <input type="text" id="upiId" placeholder="Enter UPI Reference / Transaction ID" class="form-control mb-3">
+                <button class="btn btn-success w-100 mb-3" onclick="submitUpi()">Submit UPI Payment</button>
+
+                <hr>
+
+                <h6>Bill Summary</h6>
+                <div id="billBox" class="border rounded p-3 bg-light">
+                    <p><strong>Item:</strong> <span id="billItem"></span></p>
+                    <p><strong>Price:</strong> $<span id="billPrice"></span></p>
+                    <p><strong>Status:</strong> <span class="text-primary">Pending Payment</span></p>
+                </div>
+
+                <hr>
+
+                <button class="btn btn-warning w-100" onclick="codSelected()">Cash on Delivery</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+function showPayment(productName, price) {
+    document.getElementById("productName").innerHTML = productName;
+    document.getElementById("productPrice").innerHTML = "$" + price;
+    document.getElementById("billItem").innerHTML = productName;
+    document.getElementById("billPrice").innerHTML = price;
+    let modal = new bootstrap.Modal(document.getElementById('paymentModal'));
+    modal.show();
+}
+
+function submitUpi() {
+    let ref = document.getElementById("upiId").value;
+    if(ref.trim() === ""){
+        alert("Please enter UPI Transaction ID!");
+    } else {
+        alert("Payment Verified!\nTransaction ID: " + ref);
+    }
+}
+
+function codSelected() {
+    alert("Cash on Delivery selected.\nYour order has been placed successfully!");
+}
+</script>
+
+</body>
+</html>
